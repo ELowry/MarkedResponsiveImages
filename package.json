@@ -25,8 +25,8 @@
 	},
 	"scripts": {
 		"test": "node --test \"test/**/*.test.js\" && node scripts/verify-version.mjs",
-		"build": "npm run format && npm run lint && npm run test && tsdown src/index.js --format cjs,esm,umd --global-name markedResponsiveImages --sourcemap --clean && node scripts/copy-definitions.mjs",
-		"dev": "tsdown src/index.js --format cjs,esm,umd --global-name markedResponsiveImages --sourcemap --watch",
+		"build": "npm run format && npm run lint && npm run test && tsdown src/index.js --format cjs,esm,umd --global-name markedResponsiveImages --sourcemap --clean --no-dts && node scripts/copy-definitions.mjs",
+		"dev": "tsdown src/index.js --format cjs,esm,umd --global-name markedResponsiveImages --sourcemap --watch --no-dts",
 		"lint": "eslint src && npx tsc --noEmit",
 		"format": "prettier --write \"src/**/*.{js,ts}\"",
 		"check-format": "prettier --check \"src/**/*.{js,ts}\"",
@@ -51,13 +51,13 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.13.0",
+		"eslint": "^10.15.0",
 		"eslint-config-prettier": "^10.1.8",
-		"globals": "^17.13.0",
-		"marked": "^18.1.1",
-		"prettier": "^3.9.10",
+		"globals": "^17.14.0",
+		"marked": "^18.2.1",
+		"prettier": "^3.10.1",
 		"prettier-plugin-css-order": "^2.2.0",
-		"tsdown": "^0.23.1",
+		"tsdown": "^0.23.7",
 		"typescript": "^7.0.2"
 	}
 }

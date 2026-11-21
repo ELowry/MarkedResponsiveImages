@@ -113,7 +113,10 @@ The extension looks for a specific pattern at the end of your filenames to gener
     		type="image/webp"
     	/>
     	<source
-    		srcset="img/photo__400-300.jpg 400w, img/photo__400-300-avif~webp~_800-600-avif~webp~.jpg 800w"
+    		srcset="
+    			img/photo__400-300.jpg                               400w,
+    			img/photo__400-300-avif~webp~_800-600-avif~webp~.jpg 800w
+    		"
     		type="image/jpeg"
     	/>
     	<img
@@ -134,7 +137,10 @@ The extension looks for a specific pattern at the end of your filenames to gener
 - **Resulting HTML:**
     ```html
     <picture>
-    	<source srcset="img/ui__400-300.png 1x, img/ui__400-300-1x_800-600-2x.png 2x" type="image/png" />
+    	<source
+    		srcset="img/ui__400-300.png 1x, img/ui__400-300-1x_800-600-2x.png 2x"
+    		type="image/png"
+    	/>
     	<img
     		src="img/ui__400-300-1x_800-600-2x.png"
     		width="800"
